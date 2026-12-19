@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акция - Профессиональная гигиена + отбеливание Opalescence</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="promo-block">
+            <div class="promo-block__left">
+                <div class="promo-block__image">
+                    <img src="images/promo.webp" alt="">
+                </div>
+                <div class="promo-block__info">
+                    <h1 class="promo-block__title">Акция</h1>
+                    <p class="promo-block__description">Профессиональная гигиена зубов + отбеливание системой Opalescence всего за&nbsp;<strong>9900&nbsp;руб.</strong></p>
+                    <p class="promo-block__date">Срок действия акции с&nbsp;<b>01.12.2013</b>&nbsp;г.&nbsp;до&nbsp;<b>01.01.2014</b>&nbsp;г.</p>
+                    <div class="promo-block__pointer">
+                        <p>Сделайте свою улыбку неотразимой и&nbsp;привлекательной</p>
+                        <div class="promo-block__triangle"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="promo-participate">
+                <h2>Участвовать в&nbsp;акции</h2>
+                <div class="promo-participate__form">
+                    <p>Для того чтобы принять участие в&nbsp;акции позвоните нам:<br> (812) 123-45-67 или оставьте ваш телефон:</p>
+                    <form class="promo-form" method="post">
+                        <label class="promo-form__field">
+                            <span class="promo-form__label">Имя Фамилия</span>
+                            <input name="name" autocomplete="name" placeholder="Как к вам обращаться" maxlength="120" minlength="2" pattern="[А-Яа-яЁёA-Za-z\s\-]{2,120}" title="Введите имя и фамилию (минимум 2 символа)" required/>
+                        </label>
+                        <label class="promo-form__field">
+                            <span class="promo-form__label">Контактный телефон</span>
+                            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 ___ ___-__-__" pattern="\+7\s\d{3}\s\d{3}-\d{2}-\d{2}" title="Формат: +7 999 123-45-67" required/>
+                        </label>
+                        <button class="button-red" type="submit">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="service-info">
+            <div class="service-info__column">
+                <div class="service-block">
+                    <h2>Преимущества Opalescence:</h2>
+                    <ul>
+                        <li>Безопасность</li>
+                        <li>Нейтральный рН&nbsp;геля не&nbsp;изменяет структуру зуба</li>
+                        <li>Вода в&nbsp;составе геля не&nbsp;допускает обезвоживания зуба</li>
+                        <li>Защита десен</li>
+                        <li>Содержание фторидов уменьшает риск возникновения кариеса</li>
+                        <li>Быстрый и&nbsp;стойкий результат</li>
+                    </ul>
+                </div>
+                <div class="service-block">
+                    <h2>Наши специалисты</h2>
+                    <div class="specialists-slider js-specialists-slider">
+                        <div class="specialists-slider__list swiper-wrapper">
+                            <a class="specialists-slider__card swiper-slide" href="#">
+                                <div class="specialists-slider__image">
+                                    <img src="images/dentist1.webp" alt="" width="202" height="303">
+                                </div>
+                                <p>Иванов Иван Иванович</p>
+                            </a>
+                            <a class="specialists-slider__card swiper-slide" href="#">
+                                <div class="specialists-slider__image">
+                                    <img src="images/dentist2.webp" alt="" width="202" height="303">
+                                </div>
+                                <p>Петров Петр Петрович</p>
+                            </a>
+                            <a class="specialists-slider__card swiper-slide" href="#">
+                                <div class="specialists-slider__image">
+                                    <img src="images/dentist1.webp" alt="" width="202" height="303">
+                                </div>
+                                <p>Иванов Иван Иванович</p>
+                            </a>
+                            <a class="specialists-slider__card swiper-slide" href="#">
+                                <div class="specialists-slider__image">
+                                    <img src="images/dentist2.webp" alt="" width="202" height="303">
+                                </div>
+                                <p>Петров Петр Петрович</p>
+                            </a>
+                        </div>
+                        <div class="specialists-slider__navigation">
+                            <button aria-label="Предыдущий слайд" class="swiper-button-prev">
+                                <img src="images/button-next-slide.svg" alt="" width="30" height="30">
+                            </button>
+                            <div class="specialists-slider__counter">
+                                <span class="js-current-page">1</span>/<span class="js-total-pages">1</span>
+                            </div>
+                            <button aria-label="Следующий слайд" class="swiper-button-next">
+                                <img src="images/button-next-slide.svg" alt="" width="30" height="30">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="service-info__column">
+                <div class="service-block service-block--bg">
+                    <h2>В&nbsp;стоимость входит</h2>
+                    <ul>
+                        <li>профессиональная чистка зубов</li>
+                        <li>отбеливание зубов системой Opalescence</li>
+                    </ul>
+                </div>
+                <div class="service-block service-block--link">
+                    <h2>Отзывы о&nbsp;чистке зубов</h2>
+                    <a class="service-link" href="#">Сегодня была в&nbsp;вашей клинике, мне провели процедуру по&nbsp;снятию зубных отложений</a>
+                    <a class="service-link" href="#">В&nbsp;субботу была на&nbsp;чистке зубов (камни, налет)</a>
+                </div>
+            </div>
+            <div class="service-info__column">
+                <div class="service-block service-block--icon">
+                    <h2>Наши преимущества</h2>
+                    <ul>
+                        <li>
+                            <img src="images/siren.svg" alt="" width="39" height="38">
+                            <p>Гарантированное получение помощи при острой боли в&nbsp;день боли в&nbsp;день обращения</p>
+                        </li>
+                        <li>
+                            <img src="images/guarantee.svg" alt="" width="39" height="38">
+                            <p>Гарантия на&nbsp;все виды стоматологических услуг</p>
+                        </li>
+                        <li>
+                            <img src="images/equality.svg" alt="" width="39" height="38">
+                            <p>Обслуживание по&nbsp;ДМС</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="slider.js"></script>
+</body>
+</html>
